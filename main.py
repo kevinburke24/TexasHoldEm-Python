@@ -7,9 +7,7 @@
 5. The game is also over if there are not enough cards left in the deck to play another round.
 
 Author: Kevin Burke
-
-I affirm that I have carried out my academic endeavours with full academic honesty
-- Kevin Burke"""
+"""
 
 from poker_hand import PokerHand
 from stud_poker_hand import StudPokerHand
@@ -18,7 +16,6 @@ from deck import Deck
 
 MAX_HAND_SIZE = 5
 MAX_HOLE_CARDS = 2
-
 
 def play_1(player):
     """User decides whether Hand #1 or Hand #2 is worth more. If user answer matches
@@ -53,7 +50,6 @@ def play_1(player):
             else:
                 print("Game over. Your score was ", str(score))
                 playing = False
-
 
 def play_2(player):
     """Runs the game"""

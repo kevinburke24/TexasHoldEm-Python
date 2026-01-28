@@ -1,7 +1,5 @@
 """Testing all compare_to cases of stud_poker_hand module
-
-I affirm that I have carried out my academic endeavours with full academic honesty-
-Kevin Burke"""
+"""
 
 import sys
 from testing import assert_equals, assert_in, fail_on_error, start_tests, finish_tests

@@ -1,7 +1,5 @@
 """Class creating an object representing 5 community cards
-
-I affirm that I have carried out my academic endeavours with full academic honesty-
-Kevin Burke"""
+"""
 
 from card import Card
 from deck import Deck

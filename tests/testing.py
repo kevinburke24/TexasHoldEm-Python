@@ -1,6 +1,4 @@
 """Utility functions for unit testing.
-
-:author: Chris Fernandes & Kristina Striegnitz
 """
 import traceback
 

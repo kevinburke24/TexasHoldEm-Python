@@ -1,7 +1,5 @@
 """A module containing a deck object
-
-I affirm that I have carried out my academic endeavours with full academic honesty
-- Kevin Burke"""
+"""
 
 import random as r
 from card import Card

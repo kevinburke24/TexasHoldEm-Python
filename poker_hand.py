@@ -1,7 +1,5 @@
 """A module containing a hand object
-
-I affirm that I have carried out my academic endeavours with full academic honesty
-- Kevin Burke"""
+"""
 
 from card import Card
 

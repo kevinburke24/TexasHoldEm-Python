@@ -1,7 +1,5 @@
 """Class creating an object representing a stud poker hand consisting of 2 hole cards
-
-I affirm that I have carried out my academic endeavours with full academic honesty-
-Kevin Burke"""
+"""
 
 
 from card import Card
